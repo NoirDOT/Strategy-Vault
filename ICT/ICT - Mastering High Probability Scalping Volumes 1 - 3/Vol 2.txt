@@ -1,0 +1,754 @@
+
+okay folks welcome back this is volume
+0:12
+two of three for mastering high
+0:16
+probability scalping we're focusing on
+0:19
+previous day bank liquidity runs alright
+0:27
+so we'll be reviewing the daily bias so
+0:31
+we everyone knows exactly what should be
+0:34
+done and I'm referring to a daily chart
+0:37
+here so when we're implementing the
+0:40
+daily bias what we're gonna be doing is
+0:42
+on a daily chart we're gonna be waiting
+0:43
+for a swing high to form and to be
+0:47
+broken this will be bullish okay when we
+0:50
+see a swing high broken in other words a
+0:53
+candle that has a lower high to the left
+0:56
+of it and then lower high to the right
+0:57
+of it as seen here okay if at any time
+1:03
+in the future its traded through when we
+1:07
+have that we have a bullish stage in
+1:10
+other words we anticipate a future
+1:12
+buying opportunity doesn't mean to buy
+1:15
+it right there just means we are now on
+1:18
+an alert to wait for a specific criteria
+1:24
+criteria is going to be looking for a
+1:26
+swing low to form down here okay a swing
+1:31
+low again is a candle that has a higher
+1:33
+load to the left of it and a higher load
+1:34
+to the right of it again on the daily
+1:36
+chart key point here is this swing low
+1:42
+should not take out a previous recent
+1:45
+swing low okay so if we have this
+1:48
+criteria immediately after a heist
+1:52
+broken we have the probable optimal
+1:58
+trade entry scenario by itself on a
+2:01
+daily chart okay doesn't mean it has to
+2:04
+line up with a 62 - sometimes at Racing
+2:06
+level it just means that we are in
+2:08
+effect trading with a higher
+2:13
+after breaking a short-term high so we
+2:17
+have a break-in market structure a
+2:18
+retracement so therefore the market
+2:20
+should have an ability to find momentum
+2:24
+on the upside okay when the swing low
+2:29
+forms we're going to be anticipating the
+2:31
+third candle that is this one here it's
+2:34
+high to be rated or traded through the
+2:36
+very next day so in other words the next
+2:39
+trading day where it opens preferably
+2:42
+you want to see it open below the third
+2:45
+candle the swing lows high
+2:47
+okay so here's your criterion you want
+2:51
+to see the swing low form without
+2:55
+breaking a previous swing low
+2:56
+immediately after a swing high is formed
+3:02
+but breaking a previous swing high ok so
+3:05
+again the stage for a bullish scenario
+3:07
+is anytime I swing high is broken and
+3:10
+traded to a new high expect a
+3:14
+retracement wait for a daily swing low
+3:17
+to form swing low should be a higher
+3:20
+swing load in any recent previous
+3:22
+short-term swing low the third candle
+3:28
+that makes the swing low that high you
+3:30
+want to see the next candle open below
+3:34
+that candle is high and then anticipate
+3:37
+the market to run through this candle is
+3:40
+high we're looking for previous day's
+3:46
+highs to be rated each day until a swing
+3:48
+high when a daily forms or price reaches
+3:51
+a key support or resistance level and
+3:54
+I'll give you an example what that would
+3:55
+be well the immediate candle after this
+3:58
+particular day's formation may be
+4:01
+looking for a bullish scenario okay
+4:03
+either in London or the New York
+4:05
+scenario to a raid on the previous day's
+4:09
+high the very next trading day we would
+4:12
+look for the same scenario again looking
+4:14
+for reasons to be bullish on a
+4:16
+retracement lower going higher reaching
+4:19
+for ultimately to this old high this
+4:22
+would be an area of resistance okay
+4:25
+or if it trades to that high and through
+4:28
+it we'd still maintain looking for
+4:30
+bullish scenarios buying looking for
+4:33
+previous day's highs to be taken out or
+4:36
+if we have price rally up to a degree
+4:38
+either at this level or before it in
+4:41
+creating a swing high once that forms we
+4:45
+have to wait for that swing high to be
+4:47
+broke on the upside okay there's going
+4:50
+to be a lot of missed opportunities
+4:51
+admittedly with this but it gives you a
+4:54
+specific criteria on the work within ok
+5:02
+employing the daily bias this is when
+5:04
+it's bearish and we waiting again on the
+5:08
+daily chart for a swing low on a daily
+5:12
+to be broken so we have a swing low here
+5:14
+again a daily candle that has a higher
+5:17
+low to the left of it and a higher low
+5:20
+to the right of it eventually as price
+5:23
+trades through this this break in market
+5:27
+structure it sets the stage for a
+5:29
+bearish market condition okay so we're
+5:33
+kind of like alerted to waiting for a
+5:35
+sell scenario we wait for a retracement
+5:38
+when we get the daily swing high formed
+5:41
+the third can look at it makes a swing
+5:43
+high we're going to anticipating that
+5:47
+low to be violated the very next trading
+5:49
+day key point is we don't want to see
+5:52
+this swing high break a previous swing
+5:53
+high immediately before the swing low
+5:57
+that has broken a previous swing low
+6:00
+okay so what we're doing is we're
+6:01
+looking for a swing low broken here so
+6:06
+now we have the ability to see the
+6:07
+market trade to a new a new low then it
+6:10
+retraces but will not break a swing high
+6:13
+so now we're getting net three quarter
+6:16
+back retracement okay so by itself it's
+6:22
+like an optimal trade entry doesn't have
+6:25
+to be 260 to 270 I'm searching some
+6:27
+level it's better if it does but it
+6:29
+doesn't require it you want to see the
+6:32
+market trade up until it creates a daily
+6:34
+swing high when that third candle forms
+6:37
+at its close very next trading day
+6:40
+you'll be watching for price to make an
+6:43
+attempt to trade through this candles
+6:45
+low and that remains the bias each
+6:47
+trading day until I swing low forms or
+6:50
+we trade down to this old low okay or
+6:53
+another signifigant low so again
+6:57
+summary its we're looking for a swing
+7:00
+low to form on the daily chart and then
+7:02
+it be broken then we're looking for a
+7:06
+swing high to form but does not break a
+7:08
+recent swing high so here's a swing high
+7:11
+that doesn't come back the clear or
+7:13
+break a previous swing high when to
+7:17
+swing high forms we anticipate the third
+7:19
+daily candle in the swing high right
+7:22
+here we look for its load to be rated or
+7:25
+traded through the following day and we
+7:29
+look for the previous day's low to be
+7:30
+rated each day until a new swing low on
+7:33
+a daily forms or price reaches a key
+7:36
+support resistance level now you're not
+7:41
+going to have a set up every single
+7:43
+trading day okay I've gotten a lot of
+7:45
+emails so far since I've produced a
+7:49
+first volume of this three-part series
+7:51
+and the common complaint I'm getting is
+7:55
+I'm not getting a setup every day and
+7:58
+it's not been promised okay if you look
+8:02
+at every major that's paired against the
+8:05
+dollar you can get about three to four
+8:08
+solid setups per week now that means
+8:13
+that you're probably not going to get us
+8:14
+up every single trading day chances are
+8:17
+one pair among all the ones that are
+8:20
+available will provide you a set up to
+8:23
+study so you can practice in your demo
+8:25
+account with it the emphasis is for you
+8:29
+to remember that you'd only need about
+8:32
+25 pips or so per week and if you risk
+8:35
+2% of your account and it may be high
+8:38
+admittedly for some of you but if you
+8:41
+have grown in your understanding about
+8:42
+what I'm teaching and you're willing to
+8:44
+risk 2% it takes a little bit less than
+8:48
+25 pips per week to double your
+8:51
+or make 6% compounded monthly and I
+8:55
+think that's the objective that folks
+8:57
+should be looking for when you're new
+8:59
+because it's realistic it's low but yet
+9:03
+it still doubles the account over the
+9:05
+course of a twelvemonth year so if we're
+9:10
+looking for one good set up that would
+9:13
+yield that 25 pips or so you only need
+9:16
+one scalp one set up that does that now
+9:20
+I started the current teaching week on
+9:25
+Twitter kind of building the idea of
+9:28
+making 50 pips per week if you frame
+9:31
+your scalps in such a way that it allows
+9:34
+you to aim for 25 pips you only really
+9:37
+need to set up for a week don't you now
+9:41
+I like that model personally because
+9:43
+it's very close to what I do as a
+9:46
+short-term or intraday trader I know the
+9:50
+likelihood is I want to be trading on
+9:52
+Tuesdays and Wednesdays if I can get my
+9:54
+entire weekly objective which is 50 to
+9:56
+75 pips per week if I can get that done
+9:59
+in one day then I won't do any more
+10:01
+trading after that regardless of what
+10:02
+day of the week it is but usually I hone
+10:05
+in on Tuesday and Wednesday because
+10:06
+they're primarily the best days whether
+10:08
+bullish or bearish if it's bullish for
+10:11
+the week then I'm looking for the weekly
+10:14
+low to form around Tuesday or Wednesday
+10:15
+is New York open if I can anticipate a
+10:20
+lower close or weekly bearish candle I'm
+10:25
+shooting with an expectation that we're
+10:26
+gonna be seeing lower prices by Friday's
+10:28
+close relative to Sunday's opening then
+10:31
+I'll be looking for Tuesday or Wednesday
+10:32
+--zz price action to create the high of
+10:35
+the week so if I can train and sync with
+10:37
+that idea
+10:39
+it also formulates a lot more conviction
+10:44
+and confidence behind the setups that
+10:47
+I'm looking to trade especially with
+10:48
+what's being described here it's a
+10:50
+rather simplistic approach it may have
+10:53
+been an oversimplification on my part by
+10:56
+way of creating this diagram but from an
+10:58
+internal standpoint how I view the
+11:00
+market place this is what I'm looking
+11:02
+for
+11:04
+so if I see them daily chart chances are
+11:07
+the daily chart will probably sustain
+11:10
+the move for a few days and you'll only
+11:13
+need one trading day okay so if you
+11:15
+having a scenario that's bullish or
+11:17
+bearish relative to what I just
+11:18
+described here so far in this video
+11:22
+chances are you you're probably gonna
+11:24
+have one day's worth of momentum and
+11:27
+that's all you need so every single pair
+11:29
+does not move lockstep to one another
+11:32
+they're not always moving in tandem so
+11:36
+what may be a good parent trade today
+11:38
+may not be a pair that's really good to
+11:41
+trade tomorrow but another pair may move
+11:44
+in equal or better fashion in other
+11:47
+words the setups are plenty but you have
+11:51
+to allow them to be presented in price
+11:54
+action from the daily chart and then not
+11:57
+forcing it let's take a look over at the
+12:00
+charts I'll give you an example of what
+12:03
+it looks like and we can use the kill
+12:04
+zones okay we're looking at the table
+12:10
+this is a daily chart this stroll
+12:14
+through just family random place it
+12:17
+doesn't make a difference where we start
+12:18
+out but I want you to take a look at the
+12:23
+price action here and we're going to
+12:26
+look at this swing low right here and
+12:34
+it's on the heels of a previous
+12:39
+short-term high okay so we have a
+12:46
+short-term high here lower high to the
+12:49
+left lower high to the right highest
+12:52
+high in the middle it breaks that okay
+12:55
+so now we're on a buy watch for scalping
+13:01
+this is a swing high that's broken and
+13:05
+we have to wait for a swing low to form
+13:07
+after this is broken so we're gonna be
+13:10
+anticipating a retracement after this
+13:13
+run-up says price starts to drop down
+13:16
+we have a preliminary swing low here
+13:21
+okay so this candle is the third one we
+13:25
+need to make sure we wait for price to
+13:27
+trade through this candle is high the
+13:29
+very next day it doesn't do that okay
+13:32
+now we have another candle form a
+13:34
+potential swing low here so this candle
+13:39
+here we have to wait for this candle is
+13:40
+high to be traded through very next
+13:42
+candle it doesn't do it it does it here
+13:44
+so now we can be a buyer here with a
+13:48
+Scout running previous day's high which
+13:50
+is this one okay so one July 24th 2017
+13:55
+that high again coming in at 130 57
+13:59
+that's where the liquidity run is going
+14:02
+to be right there this candle on the
+14:05
+25th of July is where we'll be looking
+14:08
+for the set up right there okay and
+14:15
+we're going to drop down into a smaller
+14:18
+time frame we use a 15-minute time frame
+14:25
+okay and I'll scrunch this up the day
+14:29
+dividers in you guys can see it so
+14:32
+previous day's high is right here so
+14:37
+I'll put a horizontal line on the chart
+14:41
+to facilitate that okay so here's where
+14:48
+the liquidity is we're running for 30 57
+14:54
+okay this day here we're looking for a
+14:59
+scenario to get long to run that liquidy
+15:03
+pool okay and we have this again it's
+15:13
+the liquidly poor wrist we're reaching
+15:14
+for previous day's high on this trading
+15:17
+day when I use the market
+15:23
+sessions I'm looking for London setups
+15:26
+and newer setups primarily this is a
+15:30
+London session low and I'll let you see
+15:33
+that here that's in London and we're
+15:37
+gonna use that as I mentioned in the
+15:41
+volume one I use session highs and lows
+15:45
+and this is the highest portion of the
+15:52
+day in terms of a 15 minute candle you
+15:55
+just put it right here you guys can see
+15:57
+it so I'm using this one and this one
+15:59
+framing the entire price moon so as
+16:03
+price starts this day here I'm not
+16:05
+concerned about anything until it gets
+16:07
+down into the optimal trade entry 62%
+16:11
+tracing level respectively 70.5 and 79%
+16:16
+okay you can see it price trades it hits
+16:18
+it here this candle comes in exactly
+16:21
+9:45 that's London and we're going into
+16:26
+a nice run into previous day's high okay
+16:31
+so you can see that was a nice little
+16:33
+scalp it offered as much as 10 20 30 40
+16:37
+pips to get to the high and if we look
+16:40
+for 10 to 20 pips of a sweep above this
+16:44
+high it takes us 10 20 here so 20 pips
+16:48
+40 pips 60 pips 70 pips or so in terms
+16:54
+of potential price range that in itself
+16:57
+is it for the week for me that would be
+17:00
+it why wouldn't you do anything else and
+17:01
+it's hard to believe but that's how I
+17:05
+operate
+17:05
+I don't look for a whole lot of setups
+17:06
+per week cuz I'm content with you know
+17:09
+doing one thing well and there it is now
+17:11
+if this were a more conservative
+17:14
+approach you could be looking for the
+17:17
+long down here based on the alcohol
+17:19
+trade entry and reaching just to the old
+17:23
+high now if that's the case say you're
+17:26
+filled at well just rounded to one
+17:29
+thirty twenty that again is getting out
+17:33
+at 57
+17:35
+it's 37 pips or so okay almost 40 pips
+17:39
+with us say 40 pips you only need to do
+17:42
+one more trade for the week for 10 pips
+17:44
+to get a 50 pip net return for the week
+17:49
+now there's a lot of folks that will say
+17:52
+don't set targets don't set goals for
+17:57
+daily or weekly because you don't know
+18:00
+what the markets going to do well I
+18:02
+would submit that that's partially true
+18:04
+we don't know with any assurity what the
+18:07
+markets going to do but we do have
+18:10
+pretty strong probabilities of wherever
+18:12
+the market may reach for and if we can
+18:15
+frame the idea of where we're trying to
+18:17
+get in at based on time and price
+18:19
+killzone and such a optimal trade entry
+18:22
+price and where we're reaching for it
+18:24
+doesn't that not offer us a definitive
+18:27
+way of determining what could be
+18:29
+reasonably expected for that particular
+18:31
+setup and if we know that we're looking
+18:33
+at intraday setup like this there's
+18:36
+typically five days per week unless it's
+18:38
+a holiday or the markets are not trading
+18:40
+because of some other bank holiday or
+18:42
+whatever we don't want to trade it we
+18:45
+can see many instances where 25 to 50
+18:50
+pips is rather easy to get now it's when
+18:56
+we get into the I want to make 250 to
+18:58
+500 pips per week then it becomes a
+19:01
+little daunting in terms of a task so I
+19:03
+think by focusing on 20-25 pips per
+19:07
+setup in an aiming for two good ones per
+19:10
+week I think 50 pips is a really low
+19:14
+hanging fruit reachable achievable and
+19:17
+certainly realistic in the scope of a
+19:20
+developing trader will you get it every
+19:22
+week no will you get it right out the
+19:25
+gate starting using my concepts no but
+19:28
+over time you will eventually grow into
+19:30
+that in an expectancy for a nice return
+19:34
+of 50 pips per week you can frame your
+19:37
+entire career on that
